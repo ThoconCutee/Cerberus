@@ -14,7 +14,7 @@ namespace Auth.BusinessImplement.Services
   {
     private const bool IsLockOutOnFailure = false;
 
-    public async Task<ServiceResult<TokensResponse>> SignUpAsync(SignUpRequest signUpRequest)
+    public async Task<ServiceResult<TokensResponse>> SignUpLegacyAsync(SignUpRequest signUpRequest)
     {
       // 1. Validate request
       // Data Annotations
@@ -36,7 +36,7 @@ namespace Auth.BusinessImplement.Services
       return ServiceResult.FromResult(tokens);
     }
 
-    public async Task<ServiceResult<TokensResponse>> SignInAsync(SignInRequest signInRequest)
+    public async Task<ServiceResult<TokensResponse>> SignInLegacyAsync(SignInRequest signInRequest)
     {
       // 1. Validate request
       // Data Annotations
